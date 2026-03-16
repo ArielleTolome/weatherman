@@ -1,0 +1,6 @@
+{
+  "openai_api_key": "sk-...",
+  "discord_webhook_url": "https://discord.com/api/webhooks/...",
+  "discord_channel_id": "1483088365950861456",
+  "max_tweets": 100
+}
